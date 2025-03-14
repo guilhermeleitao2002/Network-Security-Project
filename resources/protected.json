@@ -1,0 +1,14 @@
+{
+  "encryptedMessage": [
+    {
+      "sender_istid": "ImlzdDExMjMxMjMi",
+      "receiver_istid": "ImlzdDEzMjE1NjQi",
+      "timestamp": "IjIwMjItMDEtMDFUMTI6MDA6MDBaIg\u003d\u003d",
+      "content": "12KIamjxG1LMlX9Kvuc53BwVrmScqEZWdwWT6BGDrvg3Em6JN+9FO/kiIqWuPmcuRje2o5rGsDGNJMJRamMSPw\u003d\u003d",
+      "seq_number": "MQ\u003d\u003d"
+    }
+  ],
+  "iv": "m5F8WFxcEgQtpfyeGoocPg\u003d\u003d",
+  "encryptedSymmetricKey": "2VwKbJb4Sdko2rCqETmLga2G3MRey8/E750mLr1HZV5sF+vU1zYQ/ld+V3SNOoqEMqnUPzsEepwjJKDPdWkbfOJTrt8o8JgbZ0iPY//BTcBIw3pyQwx9aaNLyBCR6ExgKDU4n1oorAm8183+fZZ3+jPU5vJ88naHGcZRyTbNCT8\u003d",
+  "signature": "WaYEZHEo+DNY0JOHoYBo2kbosYAZShphLu+esTw4/4rkCPEymEj6Wai9ZZBAtx7l9FYGORAKxrGdQ6atX5ZJeFkTeHw5nKr8nk9Utd6R6w81RmjhGhBmeTetkb4nQZ1G7TX55TJuyrzBiQergBdFVBar7Ll2c6ZsRse+sBSh5cM\u003d"
+}
